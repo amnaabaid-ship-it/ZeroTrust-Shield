@@ -1,0 +1,11 @@
+test,result
+Customer1 own order totals correct,PASS
+Customer2 own order totals correct,PASS
+Customer1 cannot access Customer2 items,PASS
+Customer2 cannot access Customer1 items,PASS
+Unknown order access denied,PASS
+Unauthenticated access denied,PASS
+Incorrect role access denied,PASS
+Only permitted order fields returned,PASS
+Stored purchase price remains unchanged,PASS
+Revoked session access denied,PASS

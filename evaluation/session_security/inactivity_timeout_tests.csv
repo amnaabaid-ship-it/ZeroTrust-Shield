@@ -1,0 +1,8 @@
+test,result
+Successful session creation,PASS
+Session valid before inactivity limit,PASS
+Session blocked after 10 minutes inactivity,PASS
+Activity resets inactivity timer,PASS
+Active session remains valid,PASS
+Absolute 30-minute expiry enforced,PASS
+Revoked session remains blocked,PASS

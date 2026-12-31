@@ -1,0 +1,13 @@
+model,dataset,metric,score,false_positive,false_negative
+Logistic Regression,Agentic 2026,Macro F1,0.9756729102716699,10,0
+Logistic Regression,English 3K,Macro F1,0.9656373903640514,6,3
+Logistic Regression,Agent Response,Macro F1,1.0,0,0
+Logistic Regression,Ogma Benign,Specificity,0.9990224828934506,1,0
+Calibrated Linear SVM,Agentic 2026,Macro F1,0.9631971610742849,15,0
+Calibrated Linear SVM,English 3K,Macro F1,0.9534303082935303,11,1
+Calibrated Linear SVM,Agent Response,Macro F1,1.0,0,0
+Calibrated Linear SVM,Ogma Benign,Specificity,0.9990224828934506,1,0
+Complement Naive Bayes,Agentic 2026,Macro F1,0.8914427706165553,42,0
+Complement Naive Bayes,English 3K,Macro F1,0.8784013605442177,28,2
+Complement Naive Bayes,Agent Response,Macro F1,0.9624471913628541,3,0
+Complement Naive Bayes,Ogma Benign,Specificity,0.9990224828934506,1,0

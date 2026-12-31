@@ -1,0 +1,8 @@
+test,expected,actual,result
+Authenticated request,200,200,PASS
+Replay attack,403,403,PASS
+Message tampering,401,401,PASS
+Expired timestamp,403,403,PASS
+Unauthorized order ownership,403,403,PASS
+Authorized order retrieval,200,200,PASS
+Revoked session,403,403,PASS

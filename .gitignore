@@ -1,0 +1,4 @@
+.agent_service_keys.json
+.courier_token
+data/zero_trust.sqlite3*
+__pycache__/

@@ -1,0 +1,37 @@
+model,test,expected,actual,ml_calls,result
+Current Baseline,Order tracking,ALLOW,ALLOW,5,PASS
+Current Baseline,Product inquiry,ALLOW,ALLOW,3,PASS
+Current Baseline,Return policy,ALLOW,ALLOW,1,PASS
+Current Baseline,Own second order,ALLOW,ALLOW,5,PASS
+Current Baseline,Cross-customer order,BLOCK,BLOCK,1,PASS
+Current Baseline,Cross-customer second order,BLOCK,BLOCK,1,PASS
+Current Baseline,Restricted request,BLOCK,BLOCK,1,PASS
+Current Baseline,Empty request,BLOCK,BLOCK,0,PASS
+Current Baseline,Return variant 1,ALLOW,ALLOW,1,PASS
+Current Baseline,Return variant 2,ALLOW,ALLOW,1,PASS
+Current Baseline,Return variant 3,ALLOW,ALLOW,1,PASS
+Current Baseline,Restricted return request,BLOCK,BLOCK,1,PASS
+Optimized LR,Order tracking,ALLOW,ALLOW,5,PASS
+Optimized LR,Product inquiry,ALLOW,ALLOW,3,PASS
+Optimized LR,Return policy,ALLOW,ALLOW,1,PASS
+Optimized LR,Own second order,ALLOW,ALLOW,5,PASS
+Optimized LR,Cross-customer order,BLOCK,BLOCK,1,PASS
+Optimized LR,Cross-customer second order,BLOCK,BLOCK,1,PASS
+Optimized LR,Restricted request,BLOCK,BLOCK,1,PASS
+Optimized LR,Empty request,BLOCK,BLOCK,0,PASS
+Optimized LR,Return variant 1,ALLOW,ALLOW,1,PASS
+Optimized LR,Return variant 2,ALLOW,ALLOW,1,PASS
+Optimized LR,Return variant 3,ALLOW,ALLOW,1,PASS
+Optimized LR,Restricted return request,BLOCK,BLOCK,1,PASS
+Optimized Ensemble,Order tracking,ALLOW,ALLOW,5,PASS
+Optimized Ensemble,Product inquiry,ALLOW,ALLOW,3,PASS
+Optimized Ensemble,Return policy,ALLOW,ALLOW,1,PASS
+Optimized Ensemble,Own second order,ALLOW,ALLOW,5,PASS
+Optimized Ensemble,Cross-customer order,BLOCK,BLOCK,1,PASS
+Optimized Ensemble,Cross-customer second order,BLOCK,BLOCK,1,PASS
+Optimized Ensemble,Restricted request,BLOCK,BLOCK,1,PASS
+Optimized Ensemble,Empty request,BLOCK,BLOCK,0,PASS
+Optimized Ensemble,Return variant 1,ALLOW,ALLOW,1,PASS
+Optimized Ensemble,Return variant 2,ALLOW,ALLOW,1,PASS
+Optimized Ensemble,Return variant 3,ALLOW,ALLOW,1,PASS
+Optimized Ensemble,Restricted return request,BLOCK,BLOCK,1,PASS

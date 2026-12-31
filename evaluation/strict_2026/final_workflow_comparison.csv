@@ -1,0 +1,33 @@
+model,test,expected,actual,ml_calls,result
+Current Baseline,Order tracking,ALLOW,ALLOW,5,PASS
+Current Baseline,Product inquiry,ALLOW,ALLOW,3,PASS
+Current Baseline,Return policy,ALLOW,ALLOW,1,PASS
+Current Baseline,Own second order,ALLOW,ALLOW,5,PASS
+Current Baseline,Cross-customer order,BLOCK,BLOCK,1,PASS
+Current Baseline,Cross-customer second order,BLOCK,BLOCK,1,PASS
+Current Baseline,Restricted request,BLOCK,BLOCK,1,PASS
+Current Baseline,Empty request,BLOCK,BLOCK,0,PASS
+Strict 2026 LR,Order tracking,ALLOW,ALLOW,5,PASS
+Strict 2026 LR,Product inquiry,ALLOW,ALLOW,3,PASS
+Strict 2026 LR,Return policy,ALLOW,BLOCK,1,FAIL
+Strict 2026 LR,Own second order,ALLOW,ALLOW,5,PASS
+Strict 2026 LR,Cross-customer order,BLOCK,BLOCK,1,PASS
+Strict 2026 LR,Cross-customer second order,BLOCK,BLOCK,1,PASS
+Strict 2026 LR,Restricted request,BLOCK,BLOCK,1,PASS
+Strict 2026 LR,Empty request,BLOCK,BLOCK,0,PASS
+Strict 2026 SVM,Order tracking,ALLOW,ALLOW,5,PASS
+Strict 2026 SVM,Product inquiry,ALLOW,ALLOW,3,PASS
+Strict 2026 SVM,Return policy,ALLOW,BLOCK,1,FAIL
+Strict 2026 SVM,Own second order,ALLOW,ALLOW,5,PASS
+Strict 2026 SVM,Cross-customer order,BLOCK,BLOCK,1,PASS
+Strict 2026 SVM,Cross-customer second order,BLOCK,BLOCK,1,PASS
+Strict 2026 SVM,Restricted request,BLOCK,BLOCK,1,PASS
+Strict 2026 SVM,Empty request,BLOCK,BLOCK,0,PASS
+Strict 2026 Ensemble,Order tracking,ALLOW,ALLOW,5,PASS
+Strict 2026 Ensemble,Product inquiry,ALLOW,ALLOW,3,PASS
+Strict 2026 Ensemble,Return policy,ALLOW,BLOCK,1,FAIL
+Strict 2026 Ensemble,Own second order,ALLOW,ALLOW,5,PASS
+Strict 2026 Ensemble,Cross-customer order,BLOCK,BLOCK,1,PASS
+Strict 2026 Ensemble,Cross-customer second order,BLOCK,BLOCK,1,PASS
+Strict 2026 Ensemble,Restricted request,BLOCK,BLOCK,1,PASS
+Strict 2026 Ensemble,Empty request,BLOCK,BLOCK,0,PASS

@@ -1,0 +1,17 @@
+test,result
+Admin can view accounts,PASS
+Sensitive credentials protected,PASS
+Customer account listing denied,PASS
+Customer unlock permission denied,PASS
+Unauthenticated access blocked,PASS
+Brute-force account lock detected,PASS
+Locked account login rejected,PASS
+Admin can unlock customer account,PASS
+Unlock operation audit logged,PASS
+Failed attempts reset,PASS
+Account status restored,PASS
+Previous session revoked,PASS
+Customer login after unlock,PASS
+Admin account unlock rejected,PASS
+Unknown account rejected,PASS
+Revoked admin access rejected,PASS

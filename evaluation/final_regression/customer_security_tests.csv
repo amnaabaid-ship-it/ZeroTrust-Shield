@@ -1,0 +1,19 @@
+test,result
+Both customers can view product catalog,PASS
+Catalog returns only permitted fields,PASS
+Customer1 receives only own orders,PASS
+Customer2 receives only own orders,PASS
+Cross-customer order isolation,PASS
+Customer1 profile ownership,PASS
+Customer2 profile ownership,PASS
+Sensitive profile credentials excluded,PASS
+Catalog reflects database stock changes,PASS
+Product Catalog unauthenticated access denied,PASS
+Product Catalog incorrect role access denied,PASS
+My Orders unauthenticated access denied,PASS
+My Orders incorrect role access denied,PASS
+My Profile unauthenticated access denied,PASS
+My Profile incorrect role access denied,PASS
+Product Catalog revoked session rejected,PASS
+My Orders revoked session rejected,PASS
+My Profile revoked session rejected,PASS

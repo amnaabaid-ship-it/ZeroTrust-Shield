@@ -1,0 +1,12 @@
+test,result
+Admin can view active customer sessions,PASS
+Session token and token hash protected,PASS
+Customer cannot list active sessions,PASS
+Customer cannot terminate sessions,PASS
+Unauthenticated access blocked,PASS
+Admin can terminate customer session,PASS
+Terminated session access blocked,PASS
+Other customer session remains active,PASS
+Terminated session removed from active list,PASS
+Repeated termination rejected,PASS
+Revoked admin session denied,PASS

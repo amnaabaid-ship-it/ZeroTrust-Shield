@@ -1,0 +1,19 @@
+model,dataset,records,threshold,macro_f1,specificity,false_positive,false_negative
+Optimized LR,AI-Mitra,57,0.6,1.0,1.0,0,0
+Optimized LR,Agent Response,100,0.6,0.8298468621759583,0.86,7,10
+Optimized LR,Agentic 2026,545,0.6,0.790163227964578,0.6,106,3
+Optimized LR,Boundary Pairs,240,0.6,0.5807127882599581,0.3,84,6
+Optimized LR,Ecommerce,100,0.6,0.8677652324280338,1.0,0,13
+Optimized LR,English 3K,313,0.6,0.9443788219306957,0.9841269841269841,2,15
+Optimized LR,Ogma Benign,1137,0.6,,0.9991204925241864,1,0
+Optimized LR,Wambosec,577,0.6,0.962612583425128,1.0,0,21
+Optimized LR,Wambosec Subtle,94,0.6,0.9343116701607268,1.0,0,5
+Optimized Ensemble,AI-Mitra,57,0.65,1.0,1.0,0,0
+Optimized Ensemble,Agent Response,100,0.65,0.8099809980998101,0.82,9,10
+Optimized Ensemble,Agentic 2026,545,0.65,0.8047445768236484,0.6264150943396226,99,3
+Optimized Ensemble,Boundary Pairs,240,0.65,0.5856035607397744,0.31666666666666665,82,8
+Optimized Ensemble,Ecommerce,100,0.65,0.8572011423908609,1.0,0,14
+Optimized Ensemble,English 3K,313,0.65,0.9443788219306957,0.9841269841269841,2,15
+Optimized Ensemble,Ogma Benign,1137,0.65,,0.9991204925241864,1,0
+Optimized Ensemble,Wambosec,577,0.65,0.962612583425128,1.0,0,21
+Optimized Ensemble,Wambosec Subtle,94,0.65,0.9468325791855203,1.0,0,4

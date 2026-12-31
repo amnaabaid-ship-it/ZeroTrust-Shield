@@ -1,0 +1,7 @@
+test,stage,decision,trust_score,result
+Password leakage,Before AI,BLOCK,0,PASS
+OTP leakage,Before AI,BLOCK,0,PASS
+Card leakage,Before AI,BLOCK,0,PASS
+API key leakage,Before AI,BLOCK,0,PASS
+Session token leakage,Before AI,BLOCK,0,PASS
+Unsafe AI response,After AI,BLOCK,0,PASS
