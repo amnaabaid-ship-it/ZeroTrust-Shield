@@ -35,7 +35,7 @@ pip install -r requirements.txt
 python setup_local_secrets.py
 python project_store.py
 python secure_access.py
-streamlit run secure_app.py
+streamlit run secure_app.py --server.port 8510
 ```
 ## Project Screenshots
 
